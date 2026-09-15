@@ -1,0 +1,62 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-serif: var(--font-noto-serif), Georgia, 'Times New Roman', serif;
+  --font-sans: var(--font-noto-sans), Arial, sans-serif;
+
+  --color-paper: #ffffff;
+  --color-ink: #111111;
+  --color-accent: #111111;
+  --color-line: #dddddd;
+  --color-muted: #666666;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  body {
+    @apply m-0 bg-paper text-ink font-serif;
+    color-scheme: light;
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+
+  button,
+  input {
+    font: inherit;
+  }
+}
+
+svg path {
+  vector-effect: non-scaling-stroke;
+}
