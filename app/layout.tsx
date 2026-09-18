@@ -5,6 +5,7 @@ import './globals.css'
 
 const display = Cormorant_Garamond({
   subsets: ['latin'],
+  weight: ['300', '400', '500', '600'],
   variable: '--font-cormorant',
   display: 'swap',
 })

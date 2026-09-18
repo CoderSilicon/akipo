@@ -23,12 +23,13 @@ export const author = {
   nameNative: '櫻井 明宏',
   email: 'hello@sakuraiakihiro.com',
   roles: 'Writer · Calligrapher · Linguist',
-  location: 'Tokyo, Japan',
+  location: 'NULL',
   tagline: 'I write stories; Few which might haunt you and Few which will remind you the beauty of this world.',
   bio: [
-    'I publish essays, poetry, and calligraphic books. I translate contemporary fiction across languages that do not always agree.',
-    'My writing begins in one tongue and is revised in another. I teach myself occasional workshops on brush and translation, in my household.',
+    'I write essays, poetry, and the occasional book, mostly to follow questions that refuse to leave me alone. and do am curious a lot ',
+    'I shift between languages, notebooks, and forms of writing, often translating as much for discovery as for meaning. I collect questions, experiment with words, and teach myself whatever craft happens to catch my attention.'
   ],
+
   availability:
     'Available for book commissions, translation projects, editorial work, exhibitions, and lectures.',
 }
@@ -115,20 +116,18 @@ export const floatingScripts: FloatingScript[] = [
   { char: '永', position: 'top-[18%] left-[23%] text-[5.5rem] max-[760px]:text-[3rem] max-[760px]:left-[8%] max-[760px]:top-[5%]' },
   { char: '한', position: 'top-[36%] right-[9%] text-[5.1rem] max-[760px]:text-[2.8rem] max-[760px]:right-[6%] max-[760px]:top-[5%]' },
   { char: 'अ', position: 'top-[12%] right-[32%] text-[4.7rem] max-[760px]:text-[2.6rem] max-[760px]:right-[35%] max-[760px]:top-[5%]' },
-  { char: 'ع', position: 'top-[42%] left-[6%] text-[4.6rem] max-[760px]:text-[2.5rem] max-[760px]:left-[6%] max-[760px]:top-[18%]' },
+  { char: 'ص', position: 'top-[42%] left-[6%] text-[4.6rem] max-[760px]:text-[2.5rem] max-[760px]:left-[6%] max-[760px]:top-[18%]' },
   { char: 'ก', position: 'bottom-[25%] right-[28%] text-[4.5rem] max-[760px]:text-[2.4rem] max-[760px]:right-[8%] max-[760px]:top-[18%]' },
   { char: 'অ', position: 'bottom-[18%] left-[12%] text-[4.2rem] max-[760px]:text-[2.3rem] max-[760px]:left-[35%] max-[760px]:top-[18%]' },
-  { char: 'ა', position: 'top-[58%] left-[27%] text-[3.6rem] max-[760px]:text-[2rem] max-[760px]:left-[6%] max-[760px]:top-[31%]' },
+  { char: 'ഞ', position: 'top-[58%] left-[27%] text-[3.6rem] max-[760px]:text-[2rem] max-[760px]:left-[6%] max-[760px]:top-[31%]' },
   { char: 'Ω', position: 'bottom-[8%] right-[7%] text-[3.8rem] max-[760px]:text-[2.1rem] max-[760px]:right-[8%] max-[760px]:top-[31%]' },
   { char: 'Я', position: 'top-[70%] left-[56%] text-[4rem] max-[760px]:text-[2.2rem] max-[760px]:left-[35%] max-[760px]:top-[31%]' },
   { char: 'א', position: 'top-[8%] left-[42%] text-[3.4rem] max-[760px]:text-[1.9rem] max-[760px]:left-[6%] max-[760px]:top-[44%]' },
   { char: 'ა', position: 'top-[34%] left-[34%] text-[3.6rem] max-[760px]:text-[2rem] max-[760px]:right-[35%] max-[760px]:top-[44%]' },
   { char: 'ሀ', position: 'top-[62%] left-[7%] text-[3.5rem] max-[760px]:text-[1.9rem] max-[760px]:left-[35%] max-[760px]:top-[44%]' },
   { char: 'あ', position: 'bottom-[12%] right-[40%] text-[3.4rem] max-[760px]:text-[1.9rem] max-[760px]:right-[8%] max-[760px]:top-[44%]' },
-  { char: 'ა', position: 'top-[58%] left-[27%] text-[3.6rem] max-[760px]:text-[2rem] max-[760px]:left-[6%] max-[760px]:top-[57%]' },
   { char: 'ក', position: 'top-[62%] right-[6%] text-[3.7rem] max-[760px]:text-[2rem] max-[760px]:right-[8%] max-[760px]:top-[57%]' },
   { char: 'ä', position: 'top-[8%] left-[5%] text-[3.2rem] max-[760px]:text-[1.8rem] max-[760px]:left-[35%] max-[760px]:top-[57%]' },
   { char: 'அ', position: 'bottom-[9%] left-[39%] text-[5rem] max-[760px]:text-[2.7rem] max-[760px]:left-[6%] max-[760px]:top-[70%]' },
-  { char: 'ক', position: 'top-[62%] right-[6%] text-[3.7rem] max-[760px]:text-[2rem] max-[760px]:right-[8%] max-[760px]:top-[70%]' },
   { char: 'œ', position: 'top-[32%] left-[45%] text-[2.6rem] max-[760px]:text-[1.5rem] max-[760px]:left-[35%] max-[760px]:top-[70%]' },
 ]

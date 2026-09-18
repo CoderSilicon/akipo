@@ -49,22 +49,23 @@ export function HeroSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative grid min-h-svh grid-cols-[1fr_auto_1fr] items-center py-[clamp(120px,16vh,220px)] max-[760px]:block max-[760px]:min-h-[auto] max-[760px]:py-[clamp(90px,12vh,160px)]"
+      className="relative grid min-h-[82svh] grid-cols-[1.15fr_auto_0.95fr] items-center gap-x-[clamp(24px,3vw,48px)] py-[clamp(140px,20vh,240px)] max-[1100px]:grid-cols-[1.1fr_auto_0.9fr] max-[760px]:block max-[760px]:min-h-auto max-[760px]:py-[clamp(96px,14vh,140px)]"
       aria-labelledby="hero-title"
     >
-      <div className="col-start-1 max-w-[520px] pl-[8vw] max-[760px]:col-start-auto max-[760px]:pl-[6vw]">
+      <div className="col-start-1 max-w-140 pl-[clamp(24px,8vw,96px)] max-[760px]:pl-[6vw]">
         <h1
           id="hero-title"
           ref={titleRef}
-          className="mb-[clamp(48px,6vw,80px)] font-display text-[clamp(64px,9vw,140px)] leading-[0.78] font-normal tracking-[-0.08em] text-accent max-[760px]:text-[64px] [&_em]:font-normal [&_em]:text-accent [&_em]:italic"
+          className="font-display text-[clamp(64px,9vw,140px)] leading-[0.78] font-normal tracking-[-0.08em] text-ink text-balance [&_em]:font-normal [&_em]:italic [&_em]:text-ink max-[760px]:text-[64px]"
         >
           Sakurai
           <br />
-          <em>Akihiro</em>
+          <em className="font-light">Akihiro</em>
         </h1>
       </div>
 
-      <div className="col-start-2 flex flex-col items-center gap-12 max-[760px]:col-start-auto max-[760px]:my-16 max-[760px]:flex-row max-[760px]:justify-center">
+      {/* CENTER: Kanji — visual pause, breaks text monotony */}
+      <div className="col-start-2 flex flex-col items-center max-[760px]:my-10 max-[760px]:flex-row max-[760px]:justify-center">
         <KanjiStroke
           character="幽"
           className="h-[clamp(140px,18vw,260px)] w-auto font-serif text-[clamp(140px,18vw,260px)] leading-none text-accent opacity-[0.85]"
@@ -74,6 +75,7 @@ export function HeroSection() {
           stagger={0.12}
           delay={0.3}
         />
+        <span className="mt-3 font-sans text-[9px] tracking-[0.2em] text-muted/60 uppercase [writing-mode:vertical-rl] max-[760px]:[writing-mode:horizontal-tb]">yū — depth, quiet</span>
       </div>
 
       <div className="col-start-3 max-[760px]:hidden">
@@ -82,10 +84,17 @@ export function HeroSection() {
 
       <p
         ref={verticalTextRef}
-        className="absolute top-[38%] right-[3vw] text-lg leading-[1.7] text-accent [writing-mode:vertical-rl] max-[760px]:hidden"
+        className="absolute top-[34%] right-[2.2vw] font-serif text-[15px] leading-[1.8] tracking-[0.06em] text-accent/60 [writing-mode:vertical-rl] max-[760px]:hidden"
       >
         書くことは、見ること。
+        <span className="mt-4 font-sans text-[9px] tracking-[0.14em] opacity-60">to write is to see</span>
       </p>
+
+      {/* Scroll cue — flat */}
+      <div className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 max-[760px]:flex" aria-hidden>
+        <span className="font-sans text-[9px] tracking-[0.14em] text-muted/50 uppercase">scroll</span>
+        <span className="h-8 w-px bg-line" />
+      </div>
     </section>
   )
 }
@@ -140,36 +149,36 @@ function InkFieldAnimated() {
   return (
     <div
       ref={containerRef}
-      className="relative grid min-h-[530px] place-items-center bg-[radial-gradient(ellipse_at_48%_45%,rgba(0,0,0,0.06),transparent_54%)] max-[760px]:mt-[70px] max-[760px]:min-h-[420px]"
+      className="relative grid min-h-132.5 place-items-center max-[760px]:mt-17.5 max-[760px]:min-h-105"
       aria-label="Abstract ink painting inspired by a single brush gesture"
     >
       <div
         data-ink-stroke="0.94"
-        className="absolute h-[430px] w-[50px] origin-center rotate-[25deg] rounded-[48%_52%_40%_60%] bg-ink shadow-[18px_12px_0_rgba(29,40,41,0.12),-13px_-30px_0_rgba(29,40,41,0.08)]"
+        className="absolute h-107.5 w-12.5 origin-center rotate-25 rounded-[48%_52%_40%_60%] bg-ink"
       />
       <div
         data-ink-stroke="0.94"
-        className="absolute h-[45px] w-[300px] origin-center translate-x-[10px] translate-y-[20px] rotate-[-38deg] rounded-[60%_40%_50%_45%] bg-ink"
+        className="absolute h-11.25 w-75 origin-center translate-x-2.5 translate-y-5 rotate-[-38deg] rounded-[60%_40%_50%_45%] bg-ink"
       />
       <div
         data-ink-stroke="0.5"
-        className="absolute h-[3.5px] w-[360px] origin-center translate-x-[18px] translate-y-[45px] rotate-[-45deg] rounded-full bg-ink"
+        className="absolute h-[3.5px] w-90 origin-center translate-x-4.5 translate-y-11.25 -rotate-45 rounded-full bg-ink"
       />
       <div
         data-ink-dot
-        className="absolute top-[21%] left-[20%] h-[9px] w-[9px] rounded-full bg-ink"
+        className="absolute top-[21%] left-[20%] h-2.25 w-2.25 rounded-full bg-ink"
       />
       <div
         data-ink-dot
-        className="absolute right-[18%] bottom-[23%] h-[5px] w-[5px] rounded-full bg-ink"
+        className="absolute right-[18%] bottom-[23%] h-1.25 w-1.25 rounded-full bg-ink"
       />
       <span
         data-ink-label
-        className="absolute right-[3%] bottom-[8%] text-[22px] text-accent [writing-mode:vertical-rl]"
+        className="absolute right-[3%] bottom-[8%] text-[20px] tracking-[0.08em] text-accent/80 [writing-mode:vertical-rl]"
       >
         一筆
         <br />
-        <small className="font-sans text-[9px] tracking-[0.12em]">one gesture</small>
+        <small className="font-sans text-[9px] tracking-[0.14em] text-muted">one gesture — one breath</small>
       </span>
     </div>
   )

@@ -14,6 +14,16 @@
   --color-accent: #111111;
   --color-line: #dddddd;
   --color-muted: #666666;
+  --color-muted-2: #8a8a8a;
+
+  /* Fluid type scale — refined small, elegant */
+  --text-hero: clamp(40px, 6vw, 84px);
+  --text-display: clamp(28px, 3.6vw, 44px);
+  --text-section: clamp(24px, 3vw, 36px);
+  --text-lead: clamp(16px, 1.4vw, 18px);
+  --text-body: clamp(14px, 1.1vw, 15px);
+  --text-small: 12px;
+  --text-eyebrow: 10px;
 }
 
 @layer base {
@@ -45,6 +55,21 @@
   body {
     @apply m-0 bg-paper text-ink font-serif;
     color-scheme: light;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-variant-ligatures: common-ligatures;
+    font-kerning: normal;
+  }
+
+  /* Typographic hierarchy — headings pop, body rests */
+  h1, h2, h3 {
+    text-wrap: balance;
+    font-variant-ligatures: discretionary-ligatures;
+  }
+
+  p {
+    text-wrap: pretty;
   }
 
   a {

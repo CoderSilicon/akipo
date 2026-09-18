@@ -34,16 +34,16 @@ export function SiteHeader() {
   }, [])
 
   return (
-    <header ref={headerRef} className="relative flex min-h-[94px] items-center justify-between max-[760px]:min-h-18">
-      <Link href="/" className="text-base tracking-[0.08em] text-accent" aria-label="Sakurai Akihiro home">
-        明
+    <header ref={headerRef} className="relative flex min-h-23.5 items-center justify-between max-[760px]:min-h-18">
+      <Link href="/" className="group flex items-center gap-3 text-accent" aria-label="sahome">
+        <span className="grid h-9 w-9 place-items-center text-xl tracking-[0.08em]">明</span>
       </Link>
       <nav
         id="main-navigation"
         className={cn(
-          'flex gap-[30px] font-sans text-[11px] tracking-[0.04em] text-accent',
+          'flex gap-7.5 font-serif text-eyebrow tracking-[0.04em] text-accent',
           linkHover,
-          'max-[760px]:absolute max-[760px]:top-[72px] max-[760px]:right-0 max-[760px]:left-0 max-[760px]:z-[5] max-[760px]:hidden max-[760px]:flex-col max-[760px]:gap-5 max-[760px]:border-b max-[760px]:border-line max-[760px]:bg-paper max-[760px]:p-[25px_23px]',
+          'max-[760px]:absolute max-[760px]:top-18 max-[760px]:right-0 max-[760px]:left-0 max-[760px]:z-5 max-[760px]:hidden max-[760px]:flex-col max-[760px]:gap-5 max-[760px]:border-b max-[760px]:border-line max-[760px]:bg-paper max-[760px]:p-[25px_23px] text-xl',
           menuOpen && 'max-[760px]:flex',
         )}
         aria-label="Main navigation"

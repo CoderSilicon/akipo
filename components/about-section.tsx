@@ -48,23 +48,26 @@ export function AboutSection() {
 
   return (
     <section className={sectionPadding} id="about">
-      <div className="px-[8vw] max-[760px]:px-[6vw]">
+      <div className="mx-auto max-w-220 px-[8vw] max-[760px]:px-[6vw]">
         <h2
           ref={headingRef}
-          className="mb-[clamp(40px,5vw,72px)] font-display text-[clamp(28px,3.5vw,48px)] leading-[1.05] font-normal tracking-[-0.04em] text-muted"
+          className="mb-6 font-display text-[clamp(26px,3.2vw,38px)] leading-none tracking-tighter text-ink text-balance"
         >
-          我は<em>{author.nameNative}</em>
+          I am <span className="italic font-light">{author.name}.</span>
           <br />
-          <span className="text-accent">I am {author.name}.</span>
+          <span className="font-serif text-[clamp(18px,2.2vw,26px)] tracking-[0.04em] text-muted font-normal">
+            我は<em className="not-italic text-ink">{author.nameNative}</em>
+          </span>
         </h2>
-        <div ref={bodyRef} className="space-y-8">
-          <p className="text-lg leading-[1.85] text-muted">
+        <div ref={bodyRef} className="space-y-5 border-l border-line pl-5 max-[760px]:pl-4">
+          <p className="max-w-[60ch] text-[clamp(15px,1.4vw,17px)] leading-[1.7] tracking-[-0.01em] text-ink text-pretty">
             {author.bio[0]}
           </p>
-          <p className="text-lg leading-[1.85] text-muted">
+          <p className="max-w-[60ch] text-[14px] leading-[1.8] text-muted text-pretty">
             {author.bio[1]}
           </p>
-          <p className="pt-4 text-[13px] leading-[1.8] text-muted">
+          <p className="max-w-[60ch] pt-3 font-sans text-small leading-[1.7] tracking-[0.02em] text-muted/80 border-t border-line/60">
+            <span className="font-medium tracking-[0.06em] uppercase text-eyebrow text-accent">Availability — </span>
             {author.availability}
           </p>
         </div>
