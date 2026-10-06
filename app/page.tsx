@@ -3,7 +3,6 @@ import { HazeField } from '@/components/haze-field'
 import { Hero } from '@/components/hero'
 import { ScrollProgress } from '@/components/scroll-progress'
 import { Section } from '@/components/section'
-import { SiteFooter } from '@/components/site-footer'
 import { WorksSection } from '@/components/works-section'
 import { about, notes } from '@/lib/site-data'
 
