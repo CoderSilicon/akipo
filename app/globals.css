@@ -1,29 +1,22 @@
 @import 'tailwindcss';
-@import 'tw-animate-css';
-@import 'shadcn/tailwind.css';
 
-@custom-variant dark (&:is(.dark *));
-
-@theme inline {
-  --font-display: var(--font-cormorant), Georgia, serif;
+@theme {
+  /* One family, used at a few weights. The drift is the show, not the type. */
+  --font-display: var(--font-noto-serif), Georgia, 'Times New Roman', serif;
   --font-serif: var(--font-noto-serif), Georgia, 'Times New Roman', serif;
   --font-sans: var(--font-noto-sans), Arial, sans-serif;
 
-  --color-paper: #ffffff;
-  --color-ink: #111111;
-  --color-accent: #111111;
-  --color-line: #dddddd;
-  --color-muted: #666666;
-  --color-muted-2: #8a8a8a;
-
-  /* Fluid type scale — refined small, elegant */
-  --text-hero: clamp(40px, 6vw, 84px);
-  --text-display: clamp(28px, 3.6vw, 44px);
-  --text-section: clamp(24px, 3vw, 36px);
-  --text-lead: clamp(16px, 1.4vw, 18px);
-  --text-body: clamp(14px, 1.1vw, 15px);
-  --text-small: 12px;
-  --text-eyebrow: 10px;
+  /* Cold white, a deep blue, and greys with a blue cast. */
+  --color-cold: #f2f6f9;
+  --color-cold-2: #e6edf3;
+  --color-cold-3: #d5e0ea;
+  --color-navy: #14456f;
+  --color-navy-soft: #2c6ba3;
+  --color-ink: #111820;
+  --color-ink-soft: #3d4a56;
+  --color-muted: #6d7a87;
+  --color-muted-2: #9aa6b1;
+  --color-line: #d3dde6;
 }
 
 @layer base {
@@ -34,14 +27,24 @@
   }
 
   html {
-    scroll-behavior: smooth;
+    /* Lenis drives scrolling; native smooth would fight it. */
+    scroll-behavior: auto;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
   }
 
   @media (prefers-reduced-motion: reduce) {
-    html {
-      scroll-behavior: auto;
-    }
-
     *,
     *::before,
     *::after {
@@ -53,19 +56,19 @@
   }
 
   body {
-    @apply m-0 bg-paper text-ink font-serif;
-    color-scheme: light;
+    @apply bg-cold text-ink font-serif antialiased;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    font-variant-ligatures: common-ligatures;
     font-kerning: normal;
+    overflow-x: clip;
   }
 
-  /* Typographic hierarchy — headings pop, body rests */
-  h1, h2, h3 {
+  h1,
+  h2,
+  h3 {
     text-wrap: balance;
-    font-variant-ligatures: discretionary-ligatures;
+    font-weight: 400;
   }
 
   p {
@@ -76,12 +79,12 @@
     @apply text-inherit no-underline;
   }
 
-  button,
-  input {
-    font: inherit;
+  ::selection {
+    background: var(--color-navy);
+    color: var(--color-cold);
   }
 }
 
-svg path {
-  vector-effect: non-scaling-stroke;
+@utility micro {
+  @apply font-sans text-[10px] leading-none tracking-[0.22em] text-muted uppercase;
 }

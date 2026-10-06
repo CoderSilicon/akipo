@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "forest-book",
+    "alt": "An open book held up in a misty forest",
+    "width": 934,
+    "height": 1400,
+    "bytes": 186048
+  },
+  {
+    "slug": "old-books",
+    "alt": "A row of worn cloth-bound books seen edge on",
+    "width": 1400,
+    "height": 933,
+    "bytes": 138815
+  },
+  {
+    "slug": "library-shelves",
+    "alt": "Tall library shelves filled with old volumes",
+    "width": 1400,
+    "height": 821,
+    "bytes": 283503
+  },
+  {
+    "slug": "pen-nib",
+    "alt": "A fountain pen nib resting on cursive handwriting",
+    "width": 1400,
+    "height": 1051,
+    "bytes": 81488
+  },
+  {
+    "slug": "book-flatlay",
+    "alt": "An open book with a cup and reading glasses",
+    "width": 1400,
+    "height": 1050,
+    "bytes": 86164
+  },
+  {
+    "slug": "bookshop",
+    "alt": "An open book in a dim secondhand bookshop",
+    "width": 933,
+    "height": 1400,
+    "bytes": 106740
+  },
+  {
+    "slug": "notebooks",
+    "alt": "A tall stack of notebooks in cool grey tones",
+    "width": 1400,
+    "height": 931,
+    "bytes": 73422
+  },
+  {
+    "slug": "library-curve",
+    "alt": "A library curving away beneath a vaulted ceiling",
+    "width": 1000,
+    "height": 1400,
+    "bytes": 261958
+  },
+  {
+    "slug": "pen-desk",
+    "alt": "A fountain pen lying across a spiral notebook",
+    "width": 1400,
+    "height": 1051,
+    "bytes": 76637
+  },
+  {
+    "slug": "antique-spines",
+    "alt": "Antique cloth-bound book spines, close up",
+    "width": 1400,
+    "height": 933,
+    "bytes": 167649
+  },
+  {
+    "slug": "book-stack",
+    "alt": "A stack of old books against a pale wall",
+    "width": 1400,
+    "height": 933,
+    "bytes": 83264
+  },
+  {
+    "slug": "book-in-hand",
+    "alt": "A hand holding a paperback up to the light",
+    "width": 935,
+    "height": 1400,
+    "bytes": 101789
+  },
+  {
+    "slug": "library-lights",
+    "alt": "A dim library aisle under hanging bulbs",
+    "width": 1400,
+    "height": 1294,
+    "bytes": 143813
+  },
+  {
+    "slug": "plate-medium",
+    "alt": "A fountain pen nib paused over cursive handwriting",
+    "width": 960,
+    "height": 720,
+    "bytes": 47793
+  },
+  {
+    "slug": "plate-small",
+    "alt": "A hand holding a calligraphy brush",
+    "width": 246,
+    "height": 84,
+    "bytes": 3159
+  }
+]
