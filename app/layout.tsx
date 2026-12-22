@@ -1,32 +1,65 @@
 import { Analytics } from '@vercel/analytics/next'
-import { Noto_Sans, Noto_Serif } from 'next/font/google'
+import {
+  Caveat,
+  Fraunces,
+  IBM_Plex_Mono,
+  Instrument_Serif,
+  Sora,
+  Space_Grotesk,
+} from 'next/font/google'
 import type { Metadata, Viewport } from 'next'
 import { SmoothScroll } from '@/components/smooth-scroll'
 import './globals.css'
 
-const serif = Noto_Serif({
-  subsets: ['latin', 'latin-ext', 'cyrillic', 'greek', 'vietnamese'],
-  variable: '--font-noto-serif',
+const fraunces = Fraunces({
+  subsets: ['latin'],
+  variable: '--font-fraunces',
   display: 'swap',
 })
 
-const sans = Noto_Sans({
-  subsets: ['latin', 'latin-ext'],
-  variable: '--font-noto-sans',
+const instrument = Instrument_Serif({
+  subsets: ['latin'],
+  weight: '400',
+  variable: '--font-instrument',
+  display: 'swap',
+})
+
+const space = Space_Grotesk({
+  subsets: ['latin'],
+  variable: '--font-space',
+  display: 'swap',
+})
+
+const sora = Sora({
+  subsets: ['latin'],
+  variable: '--font-sora',
+  display: 'swap',
+})
+
+const mono = IBM_Plex_Mono({
+  subsets: ['latin'],
+  variable: '--font-mono',
+  display: 'swap',
+  weight: ['400', '500'],
+})
+
+const caveat = Caveat({
+  subsets: ['latin'],
+  variable: '--font-caveat',
   display: 'swap',
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://sakuraiakihiro.com'),
-  title: 'Sakurai Akihiro',
+  metadataBase: new URL('https://akihiro.works'),
+  title: 'Akihiro',
   description:
-    'Sakurai Akihiro is a writer and calligrapher. Essays, poems, and the occasional book, made slowly.',
+    'Akihiro is a storyteller, poet, learner, and music lover. Essays, poems, and the occasional book, made slowly.',
   icons: '/logo.png',
 }
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#f2f6f9',
+  themeColor: '#ddefc9',
 }
 
 export default function RootLayout({
@@ -35,10 +68,13 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${serif.variable} ${sans.variable}`}>
+    <html
+      lang="en"
+      className={`${fraunces.variable} ${instrument.variable} ${space.variable} ${sora.variable} ${mono.variable} ${caveat.variable}`}
+    >
       <body className="font-serif">
         <SmoothScroll>{children}</SmoothScroll>
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+        {process.env.VERCEL && <Analytics />}
       </body>
     </html>
   )

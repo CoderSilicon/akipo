@@ -1,7 +1,7 @@
 import { ContactPanel } from '@/components/contact-panel'
-import { HazeField } from '@/components/haze-field'
+import { FieldIndex } from '@/components/field-index'
 import { Hero } from '@/components/hero'
-import { ScrollProgress } from '@/components/scroll-progress'
+import { Portrait } from '@/components/portrait'
 import { Section } from '@/components/section'
 import { WorksSection } from '@/components/works-section'
 import { about, notes } from '@/lib/site-data'
@@ -9,10 +9,10 @@ import { about, notes } from '@/lib/site-data'
 export default function Page() {
   return (
     <>
-      <HazeField />
-      <ScrollProgress />
 
       <Hero />
+
+      <Portrait />
 
       <Section id="about">
         <div className="flex flex-col gap-[clamp(18px,2.6vh,32px)]">
@@ -27,6 +27,7 @@ export default function Page() {
         </div>
       </Section>
 
+      <FieldIndex />
       <WorksSection />
 
       <Section id="notes">
@@ -41,6 +42,7 @@ export default function Page() {
           ))}
         </div>
       </Section>
+
 
       <ContactPanel />
     </>

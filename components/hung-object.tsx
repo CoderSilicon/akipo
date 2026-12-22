@@ -18,7 +18,7 @@ export function HungObject({ photo }: { photo: HungPhoto }) {
       y={photo.drift}
       // Geometry goes through custom properties, not inline styles, so the
       // narrow-screen overrides in the class list can actually win.
-      className={`absolute left-[var(--x)] top-[var(--y)] w-[var(--w)] max-[760px]:relative max-[760px]:left-auto max-[760px]:top-auto max-[760px]:mx-auto max-[760px]:mt-[clamp(48px,7vh,84px)] max-[760px]:w-[62%] max-[760px]:max-w-[220px]${
+      className={`absolute left-(--x) top-(--y) w-(--w) max-[760px]:relative max-[760px]:left-auto max-[760px]:top-auto max-[760px]:mx-auto max-[760px]:mt-[clamp(48px,7vh,84px)] max-[760px]:w-[62%] max-[760px]:max-w-[220px]${
         photo.mobile ? '' : ' max-[760px]:hidden'
       }`}
       style={
@@ -35,7 +35,7 @@ export function HungObject({ photo }: { photo: HungPhoto }) {
         width={photo.width}
         height={photo.height}
         // Height follows the natural ratio, so the image is never cropped.
-        className="h-auto w-full saturate-[0.82]"
+        className="h-auto w-full saturate-[0.8] contrast-[0.98]"
       />
     </Drift>
   )

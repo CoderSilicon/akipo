@@ -1,22 +1,28 @@
 @import 'tailwindcss';
 
 @theme {
-  /* One family, used at a few weights. The drift is the show, not the type. */
-  --font-display: var(--font-noto-serif), Georgia, 'Times New Roman', serif;
-  --font-serif: var(--font-noto-serif), Georgia, 'Times New Roman', serif;
-  --font-sans: var(--font-noto-sans), Arial, sans-serif;
+  /* A small type system: a high-contrast display serif, a workhorse serif,
+     a geometric sans, a mono for data, and a script for accents. */
+  --font-display: var(--font-instrument), Georgia, 'Times New Roman', serif;
+  --font-serif: var(--font-fraunces), Georgia, 'Times New Roman', serif;
+  --font-sans: var(--font-sora), system-ui, sans-serif;
+  --font-space: var(--font-space), 'Helvetica Neue', sans-serif;
+  --font-mono: var(--font-mono), 'Courier New', monospace;
+  --font-caveat: var(--font-caveat), 'Segoe Script', cursive;
 
-  /* Cold white, a deep blue, and greys with a blue cast. */
-  --color-cold: #f2f6f9;
-  --color-cold-2: #e6edf3;
-  --color-cold-3: #d5e0ea;
-  --color-navy: #14456f;
-  --color-navy-soft: #2c6ba3;
-  --color-ink: #111820;
-  --color-ink-soft: #3d4a56;
-  --color-muted: #6d7a87;
-  --color-muted-2: #9aa6b1;
-  --color-line: #d3dde6;
+  /* Cream, leaf green, and sky blue, sampled from public/logo.png. */
+  --color-cream: #ddefc9;
+  --color-paper: #fafdf9;
+  --color-blue: #2694d0;
+  --color-blue-deep: #1b78ad;
+  --color-green: #018952;
+  --color-green-deep: #016b42;
+  --color-green-dark: #004e00;
+  --color-lime: #9edbab;
+  --color-ink: #0b2b1e;
+  --color-ink-soft: #3d4a42;
+  --color-muted: #5f6f63;
+  --color-line: #c9d8c2;
 }
 
 @layer base {
@@ -56,7 +62,7 @@
   }
 
   body {
-    @apply bg-cold text-ink font-serif antialiased;
+    @apply text-ink font-serif antialiased;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -80,11 +86,37 @@
   }
 
   ::selection {
-    background: var(--color-navy);
-    color: var(--color-cold);
+    background: var(--color-green-dark);
+    color: var(--color-cream);
   }
 }
 
 @utility micro {
   @apply font-sans text-[10px] leading-none tracking-[0.22em] text-muted uppercase;
+}
+
+@layer utilities {
+  .font-fraunces {
+    font-family: var(--font-fraunces), Georgia, 'Times New Roman', serif;
+  }
+
+  .font-instrument {
+    font-family: var(--font-instrument), Georgia, 'Times New Roman', serif;
+  }
+
+  .font-space {
+    font-family: var(--font-space), 'Helvetica Neue', Arial, sans-serif;
+  }
+
+  .font-sora {
+    font-family: var(--font-sora), system-ui, sans-serif;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono), 'Courier New', monospace;
+  }
+
+  .font-caveat {
+    font-family: var(--font-caveat), 'Segoe Script', cursive;
+  }
 }

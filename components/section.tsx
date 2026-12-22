@@ -44,7 +44,7 @@ export function Section({
         inside them with room to spare at any width. The px cap stops it getting
         absurd on a very wide display.
       */}
-      <div className="relative z-10 mx-auto w-[52cqw] max-w-[760px] max-[760px]:w-full">
+      <div className="relative z-10 mx-auto w-[52cqw] max-w-190 max-[760px]:w-full">
         {children}
       </div>
 

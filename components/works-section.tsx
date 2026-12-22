@@ -28,7 +28,7 @@ export function WorksSection() {
       className="@container relative px-[clamp(16px,3vw,56px)] pb-[clamp(56px,9vh,124px)] pt-[clamp(56px,9vh,124px)]"
       style={{ minHeight: `${SECTION_MIN_HEIGHT_SVH.works}svh` }}
     >
-      <ul className="mx-auto w-[52cqw] max-w-[760px] max-[760px]:w-full">
+      <ul className="mx-auto w-[52cqw] max-w-190 max-[760px]:w-full">
         {works.map((work) => (
           <li
             key={work.title}
@@ -37,7 +37,7 @@ export function WorksSection() {
 
             <div className="min-w-0">
               <h3 className="font-display text-[clamp(21px,2.1vw,32px)] leading-[1.16] tracking-[-0.02em] text-ink">
-               + {work.title}
+                {work.title}
               </h3>
               <p className="mt-[clamp(7px,1.1vh,14px)] max-w-[46ch] text-[clamp(13px,1.05vw,16px)] leading-[1.62] text-ink-soft">
                 {work.kind}
