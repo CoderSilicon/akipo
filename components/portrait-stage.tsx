@@ -79,7 +79,7 @@ export function PortraitStage({
 
         <div className="col-span-12 order-1 flex justify-center md:col-span-6 md:col-start-7 md:order-2">
           <Drift y={12} className="w-[min(70vw,420px)] max-w-full">
-            <div className="rounded-full border border-green-dark/25 p-[clamp(10px,1.4vw,16px)]">
+            <div className="rounded-full p-[clamp(10px,1.4vw,16px)]">
               <div className="relative aspect-square w-full overflow-hidden rounded-full bg-paper">
                 {profileSrc && !profileFailed ? (
                   <Image

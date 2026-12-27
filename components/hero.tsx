@@ -71,24 +71,13 @@ export function Hero() {
     >
       <div className="flex flex-col items-center">
         <div ref={titleRef} className="text-center will-change-transform">
-          <h1 className="font-display text-[clamp(46px,10.5vw,164px)] leading-[0.94] font-semibold tracking-widest text-green-dark uppercase">
+          <h1 className="font-display text-[clamp(46px,10.5vw,164px)] leading-[0.94] font-semibold tracking-widest text-green-dark">
             <span className="block overflow-hidden pb-[0.06em]">
               <span data-hero-name className="block">
-                Akihiro
+                ৎAakihiro
               </span>
             </span>
           </h1>
-        </div>
-
-        <div
-          data-hero-meta
-          className="mt-[clamp(28px,4vh,48px)] flex flex-col items-center gap-4"
-        >
-          <p className="micro text-blue">{author.heroLine}</p>
-          <div className="flex items-center gap-3">
-            <span className="h-px w-12 bg-green-dark/25" />
-            <span className="h-px w-12 bg-green-dark/25" />
-          </div>
         </div>
       </div>
     </section>

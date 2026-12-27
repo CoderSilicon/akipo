@@ -53,8 +53,8 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://akihiro.works'),
   title: 'Akihiro',
   description:
-    'Akihiro is a storyteller, poet, learner, and music lover. Essays, poems, and the occasional book, made slowly.',
-  icons: '/logo.png',
+    'This portfolio is about, a person named `Akihiro` who happnes to be a storyteller, poet, learner, and music lover and much more, just doesnt want to reveal. But you can still see a quick glimpse of personality of that creature.',
+  icons: '/ico.png',
 }
 
 export const viewport: Viewport = {

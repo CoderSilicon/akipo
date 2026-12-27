@@ -1,7 +1,7 @@
 export const author = {
   name: "Akihiro",
   roles: "Storyteller",
-  email: "sourishkumar8@gmail.com",
+  email: "akihirosakurai@gmail.com",
   rolesLine: "Storyteller. Poet. Learner. Music lover. Medical enthusiast.",
   heroLine: "Storyteller · Poet · Learner · Music lover",
   sign: "Open to commissions, lectures, and translations.",
